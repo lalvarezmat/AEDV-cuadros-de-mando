@@ -6,8 +6,9 @@ Cuadros de mandos de ejemplo de la asignatura **Análisis Exploratorio de Datos 
 
 | Cuadro de mandos | Versión para RStudio |
 |---|---|
-| [Mapa coroplético del gasto público por sectores](https://lalvarezmat.github.io/AEDV-cuadros-de-mando/mapa_coropletico/) | [Dashboard_mapa_coropletico.Rmd](https://ctim.es/AEDV/Dashboard_mapa_coropletico.Rmd) |
+| [Gasto público por sectores (Eurostat)](https://lalvarezmat.github.io/AEDV-cuadros-de-mando/eurostat_gasto_publico/) | [Dashboard_eurostat_gasto_publico.Rmd](https://ctim.es/AEDV/Dashboard_eurostat_gasto_publico.Rmd) |
+| [Ocupados de la EPA por comunidad autónoma (INE)](https://lalvarezmat.github.io/AEDV-cuadros-de-mando/epa_ocupados/) | [Dashboard_epa_ocupados.Rmd](https://ctim.es/AEDV/Dashboard_epa_ocupados.Rmd) |
 
-La primera vez el navegador descarga R y los paquetes que usa el cuadro de mandos (unos 160 MB), así que tarda; las siguientes se abre en unos segundos.
+La primera vez el navegador descarga R y los paquetes que usa el cuadro de mandos (unos 300 MB), así que tarda; las siguientes se abre mucho antes.
 
-Este repositorio contiene el sitio ya exportado con `shinylive::export()`; el código de cada cuadro de mandos está en su carpeta, en `app.json`.
+Cada cuadro de mandos se genera automáticamente a partir de su `.Rmd` (flexdashboard con `runtime: shiny`) y se exporta con `shinylive::export()`. El código está en `app.json` de su carpeta.

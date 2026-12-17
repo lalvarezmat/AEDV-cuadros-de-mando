@@ -30,15 +30,23 @@
   R funciona dentro de la página gracias a <a href="https://posit-dev.github.io/r-shinylive/">shinylive</a> (webR).</p>
 
   <p class="aviso"><strong>La primera vez tarda.</strong> El navegador descarga R y los paquetes que usa el cuadro de mandos
-  (unos 160 MB): según la conexión, de medio minuto a varios minutos. Mientras tanto verás
-  «Loading packages and starting app…». Las siguientes veces se abre en unos segundos, porque el navegador lo guarda.</p>
+  (unos 300 MB): según la conexión, de un minuto a varios. Mientras tanto verás
+  «Loading packages and starting app…». Las siguientes veces se abre mucho antes, porque el navegador lo guarda.
+  Los dos cuadros de mandos usan casi los mismos paquetes: después de abrir uno, el otro carga deprisa.</p>
 
   <div class="cuadro">
-    <h2><a href="mapa_coropletico/">Mapa coroplético del gasto público por sectores</a></h2>
-    <p>Gasto de las administraciones públicas por sectores (funciones COFOG) de 30 países europeos y la UE-27, de Eurostat.
-    Se elige el indicador, el sector, el año (uno concreto, el último disponible de cada país o la media en el periodo)
-    y la unidad (valor del indicador o incremento anual en %), y se pulsa <em>Calcular</em>.</p>
-    <p>Versión para RStudio: <a href="https://ctim.es/AEDV/Dashboard_mapa_coropletico.Rmd">Dashboard_mapa_coropletico.Rmd</a>.</p>
+    <h2><a href="eurostat_gasto_publico/">Gasto público por sectores (Eurostat)</a></h2>
+    <p>Gasto de las administraciones públicas por sectores (funciones COFOG) de 30 países europeos y la UE-27.
+    Páginas: presentación de los datos, series, predicción (ARIMA y STL + ARIMA), mapa, comparación de dos sectores y PCA con k-means.
+    En cada página se eligen las opciones y se pulsa el botón.</p>
+    <p>Versión para RStudio: <a href="https://ctim.es/AEDV/Dashboard_eurostat_gasto_publico.Rmd">Dashboard_eurostat_gasto_publico.Rmd</a>.</p>
+  </div>
+
+  <div class="cuadro">
+    <h2><a href="epa_ocupados/">Ocupados de la EPA por comunidad autónoma (INE)</a></h2>
+    <p>La misma plantilla con tres atributos (sexo, grupo de edad e indicador), datos trimestrales y dos niveles territoriales
+    (comunidad y provincia).</p>
+    <p>Versión para RStudio: <a href="https://ctim.es/AEDV/Dashboard_epa_ocupados.Rmd">Dashboard_epa_ocupados.Rmd</a>.</p>
   </div>
 </main>
 </body>
