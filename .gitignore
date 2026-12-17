@@ -1,0 +1,14 @@
+# Ruido de Windows / Google Drive
+desktop.ini
+Thumbs.db
+
+# Sesiones y temporales de R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Ficheros de Claude Code: este repositorio es PUBLICO y no deben llegar aqui nunca.
+.claude/
+CLAUDE.md
+settings.local.json
+*.local.json
